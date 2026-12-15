@@ -158,3 +158,19 @@ print("\nFINAL MODEL EVALUATION")
 print(evaluation.to_string(index=False))
 
 print("\nAll evaluation results saved successfully!")
+# Evaluation metrics comparison graph
+evaluation.set_index("Model").plot(
+    kind="bar",
+    figsize=(10, 6)
+)
+
+plt.title("Classification Model Evaluation Comparison")
+plt.ylabel("Score")
+plt.xlabel("Machine Learning Models")
+plt.ylim(0, 1)
+plt.xticks(rotation=0)
+plt.legend(title="Metrics")
+plt.tight_layout()
+
+plt.savefig("results/evaluation_metrics_comparison.png")
+plt.show()
