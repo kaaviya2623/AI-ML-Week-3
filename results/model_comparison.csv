@@ -1,0 +1,3 @@
+Model,Evaluation Metric,Score
+Linear Regression,R2 Score,0.39153604990582214
+Logistic Regression,Accuracy,0.875
