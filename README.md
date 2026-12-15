@@ -98,3 +98,47 @@ Week-3-Regression/
 ├── requirements.txt
 └── README.md
 ```
+## Task 2: Decision Tree and Random Forest
+
+### Objective
+The objective of this task is to train and compare Decision Tree and Random Forest classification models using the Red Wine Quality dataset.
+
+### Dataset
+- Dataset: Red Wine Quality Dataset
+- Source: UCI Machine Learning Repository
+- Input features: 11 physicochemical properties
+- Target: Wine quality
+- Classification:
+  - 0 – Not Good (quality below 7)
+  - 1 – Good (quality 7 or above)
+
+### Implementation
+1. Loaded and prepared the Red Wine Quality dataset.
+2. Created a binary target column based on wine quality.
+3. Split the dataset into 80% training and 20% testing data.
+4. Trained a Decision Tree Classifier.
+5. Trained a Random Forest Classifier.
+6. Evaluated both models using Accuracy, Precision, Recall and F1-score.
+7. Generated a comparison chart and saved the evaluation results.
+
+### Model Performance
+
+| Metric | Decision Tree | Random Forest |
+|---|---:|---:|
+| Accuracy | 91.9% | 90.3% |
+| Precision | 73.0% | 92.9% |
+| Recall | 62.8% | 30.2% |
+| F1-score | 67.5% | 45.6% |
+
+### Results
+- Decision Tree achieved better accuracy, recall and F1-score.
+- Random Forest achieved higher precision.
+- Decision Tree provided better overall balanced performance on this test dataset.
+
+### Conclusion
+Both classification models were successfully trained and evaluated. The Decision Tree performed better overall than Random Forest for this experiment. This task helped demonstrate how tree-based models can be used for classification and how different evaluation metrics help compare machine learning models.
+
+### Files
+- `tree_models.py` – Model training and evaluation code.
+- `results/tree_model_comparison.csv` – Model comparison metrics.
+- `results/tree_model_comparison.png` – Model comparison visualization.
