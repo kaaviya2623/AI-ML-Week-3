@@ -142,3 +142,77 @@ Both classification models were successfully trained and evaluated. The Decision
 - `tree_models.py` – Model training and evaluation code.
 - `results/tree_model_comparison.csv` – Model comparison metrics.
 - `results/tree_model_comparison.png` – Model comparison visualization.
+## Task 3: Model Evaluation
+
+### Objective
+The objective of this task is to evaluate machine learning classification models using Precision, Recall, F1-score, ROC-AUC and Confusion Matrix.
+
+### Dataset
+- Dataset: Red Wine Quality Dataset
+- Source: UCI Machine Learning Repository
+- Input features: 11 physicochemical properties
+- Target variable: Wine Quality
+- Classification:
+  - 0 – Not Good (quality below 7)
+  - 1 – Good (quality 7 or above)
+
+### Models Evaluated
+1. Logistic Regression
+2. Decision Tree
+3. Random Forest
+
+### Evaluation Metrics
+
+- **Precision:** Measures how many predicted positive samples are actually positive.
+- **Recall:** Measures how many actual positive samples are correctly identified.
+- **F1-score:** Harmonic mean of Precision and Recall.
+- **ROC-AUC:** Measures the model's ability to distinguish between positive and negative classes.
+- **Confusion Matrix:** Displays correct and incorrect predictions for each class.
+
+### Model Evaluation Results
+
+| Model | Precision | Recall | F1-score | ROC-AUC |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 69.57% | 37.21% | 48.48% | 88.04% |
+| Decision Tree | 72.97% | 62.79% | 67.50% | 86.70% |
+| Random Forest | 92.86% | 30.23% | 45.61% | 93.87% |
+
+### Confusion Matrix Interpretation
+
+The test dataset contains 320 samples, including 277 Not Good and 43 Good samples.
+
+| Model | True Negative | False Positive | False Negative | True Positive |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 270 | 7 | 27 | 16 |
+| Decision Tree | 267 | 10 | 16 | 27 |
+| Random Forest | 276 | 1 | 30 | 13 |
+
+The Decision Tree correctly identified the highest number of good-quality wine samples. Random Forest produced the fewest false positives.
+
+### Key Findings
+
+- Random Forest achieved the highest ROC-AUC of 93.87%.
+- Random Forest also achieved the highest precision of 92.86%.
+- Decision Tree achieved the highest recall of 62.79%.
+- Decision Tree achieved the highest F1-score of 67.50%.
+- Logistic Regression achieved a ROC-AUC of 88.04%.
+
+### Conclusion
+
+All three classification models were evaluated using multiple performance metrics. Random Forest demonstrated the highest ROC-AUC, while Decision Tree achieved the best balance between Precision and Recall based on its F1-score.
+
+This task helped demonstrate the importance of using multiple evaluation metrics instead of relying only on accuracy when evaluating classification models.
+
+### Files Generated
+
+- `model_evaluation.py` – Model evaluation implementation.
+- `results/model_evaluation_metrics.csv` – Evaluation metrics comparison.
+- `results/confusion_matrices.png` – Confusion matrices of all three models.
+- `results/roc_curve_comparison.png` – ROC curve comparison.
+
+### Technologies Used
+
+- Python
+- Pandas
+- Matplotlib
+- Scikit-learn
